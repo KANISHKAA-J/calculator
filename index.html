@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="calculator-container">
+        <div class="calculator">
+            <!-- Display Screen -->
+            <div class="display">
+                <div class="previous-operand" id="previous-operand"></div>
+                <div class="current-operand" id="current-operand">0</div>
+            </div>
+
+            <!-- Buttons Grid -->
+            <div class="buttons">
+                <!-- Top Row: Special Buttons -->
+                <button class="btn btn-special" data-action="clear" aria-label="Clear all">C</button>
+                <button class="btn btn-special" data-action="delete" aria-label="Delete last character">⌫</button>
+                <button class="btn btn-special empty" disabled></button>
+                <button class="btn btn-operator" data-action="operator" data-value="÷" aria-label="Divide">÷</button>
+
+                <!-- Numbers and Operators -->
+                <button class="btn btn-number" data-action="number" data-value="7">7</button>
+                <button class="btn btn-number" data-action="number" data-value="8">8</button>
+                <button class="btn btn-number" data-action="number" data-value="9">9</button>
+                <button class="btn btn-operator" data-action="operator" data-value="×" aria-label="Multiply">×</button>
+
+                <button class="btn btn-number" data-action="number" data-value="4">4</button>
+                <button class="btn btn-number" data-action="number" data-value="5">5</button>
+                <button class="btn btn-number" data-action="number" data-value="6">6</button>
+                <button class="btn btn-operator" data-action="operator" data-value="-" aria-label="Subtract">-</button>
+
+                <button class="btn btn-number" data-action="number" data-value="1">1</button>
+                <button class="btn btn-number" data-action="number" data-value="2">2</button>
+                <button class="btn btn-number" data-action="number" data-value="3">3</button>
+                <button class="btn btn-operator" data-action="operator" data-value="+" aria-label="Add">+</button>
+
+                <!-- Bottom Row -->
+                <button class="btn btn-number btn-zero" data-action="number" data-value="0">0</button>
+                <button class="btn btn-number" data-action="decimal" data-value=".">.</button>
+                <button class="btn btn-equal" data-action="calculate" aria-label="Calculate">=</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
